@@ -251,3 +251,12 @@ BDD <-- SQL :5432 --> Backend <-- REST :3000 --> Frontend <-- :5173 --> Utilisat
 ```
 
 Félicitation ! Vous avez réussi à suivre le cahier des charges de Jean-Michel !
+## Lancer le projet en local
+
+Les identifiants ne sont pas stockés dans le dépôt. Avant le premier lancement, créer les deux fichiers `.env` à partir des modèles :
+
+```bash
+cp bdd/.env.example bdd/.env          # identifiants de la base PostgreSQL
+cp backend/.env.example backend/.env  # connexion du backend, avec les mêmes identifiants
+cd bdd && docker compose up -d
+```
